@@ -26,7 +26,7 @@ cd backend
 npm install
 ```
 
-Provide your own private `backend/.env` with a MongoDB connection string (`MONGO_URI`) and an appropriate `PORT`. Run `node server.js` from the backend folder and `npm run dev` from the repository root in a separate terminal. This is an early prototype; API addresses and local settings may need adjustment.
+Provide your own private `backend/.env` with a MongoDB connection string (`MONGO_URI`) and `PORT=5173` (the client expects that local API port). Start `node server.js` from the backend folder first, then run `npm run dev` from the repository root in a separate terminal; Vite will select an available port. This is an early prototype; API addresses and local settings may need adjustment.
 
 ## Project structure
 
