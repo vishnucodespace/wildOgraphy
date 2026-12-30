@@ -1,8 +1,36 @@
-# React + Vite
+# Wildography | Early Prototype
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An earlier iteration of a wildlife-focused social-media application, built to explore full-stack development with React and Express.
 
-Currently, two official plugins are available:
+For the newer implementation with expanded authentication and social features, see [Wildography](https://github.com/vishnucodespace/wildographyfinal).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Scope
+
+- Wildlife post browsing, search, and upload interfaces
+- Profile and settings screens
+- Express user and post routes connected to MongoDB
+
+## Technologies
+
+React, Vite, Material UI, React Router, Node.js, Express, and Mongoose.
+
+## Local development
+
+Install front-end and backend dependencies:
+
+```bash
+git clone https://github.com/vishnucodespace/wildOgraphy.git
+cd wildOgraphy
+npm install
+cd backend
+npm install
+```
+
+Provide your own private `backend/.env` with a MongoDB connection string (`MONGO_URI`) and an appropriate `PORT`. Run `node server.js` from the backend folder and `npm run dev` from the repository root in a separate terminal. This is an early prototype; API addresses and local settings may need adjustment.
+
+## Project structure
+
+- `src/`: React UI and pages
+- `backend/models/`: User and post models
+- `backend/routes/`: Express API routes
+- `backend/server.js`: API entry point
